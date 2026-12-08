@@ -1,0 +1,242 @@
+[
+  {
+    "id": 1,
+    "title": "Wireless Headphones",
+    "price": 79.99,
+    "description": "Over-ear Bluetooth headphones with 30 hour battery life and a built-in microphone.",
+    "category": "electronics",
+    "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20400%20300%22%3E%3Crect%20width%3D%22400%22%20height%3D%22300%22%20fill%3D%22%231a73e8%22%20opacity%3D%220.12%22/%3E%3Ccircle%20cx%3D%22200%22%20cy%3D%22150%22%20r%3D%2280%22%20fill%3D%22%231a73e8%22%20opacity%3D%220.18%22/%3E%3Ctext%20x%3D%22200%22%20y%3D%22172%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2264%22%20font-weight%3D%22bold%22%20fill%3D%22%231a73e8%22%20text-anchor%3D%22middle%22%3EWH%3C/text%3E%3C/svg%3E",
+    "rating": {
+      "rate": 3.8,
+      "count": 47
+    }
+  },
+  {
+    "id": 2,
+    "title": "USB-C Charging Hub",
+    "price": 34.5,
+    "description": "Seven port hub with HDMI, two USB-A, SD card reader and pass-through charging.",
+    "category": "electronics",
+    "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20400%20300%22%3E%3Crect%20width%3D%22400%22%20height%3D%22300%22%20fill%3D%22%231a73e8%22%20opacity%3D%220.12%22/%3E%3Ccircle%20cx%3D%22200%22%20cy%3D%22150%22%20r%3D%2280%22%20fill%3D%22%231a73e8%22%20opacity%3D%220.18%22/%3E%3Ctext%20x%3D%22200%22%20y%3D%22172%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2264%22%20font-weight%3D%22bold%22%20fill%3D%22%231a73e8%22%20text-anchor%3D%22middle%22%3EUC%3C/text%3E%3C/svg%3E",
+    "rating": {
+      "rate": 4.1,
+      "count": 54
+    }
+  },
+  {
+    "id": 3,
+    "title": "Mechanical Keyboard",
+    "price": 119.0,
+    "description": "Tenkeyless keyboard with tactile switches and a detachable USB-C cable.",
+    "category": "electronics",
+    "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20400%20300%22%3E%3Crect%20width%3D%22400%22%20height%3D%22300%22%20fill%3D%22%231a73e8%22%20opacity%3D%220.12%22/%3E%3Ccircle%20cx%3D%22200%22%20cy%3D%22150%22%20r%3D%2280%22%20fill%3D%22%231a73e8%22%20opacity%3D%220.18%22/%3E%3Ctext%20x%3D%22200%22%20y%3D%22172%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2264%22%20font-weight%3D%22bold%22%20fill%3D%22%231a73e8%22%20text-anchor%3D%22middle%22%3EMK%3C/text%3E%3C/svg%3E",
+    "rating": {
+      "rate": 4.4,
+      "count": 61
+    }
+  },
+  {
+    "id": 4,
+    "title": "Portable Speaker",
+    "price": 45.0,
+    "description": "Water resistant speaker with a twelve hour battery and a strap for a bike handlebar.",
+    "category": "electronics",
+    "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20400%20300%22%3E%3Crect%20width%3D%22400%22%20height%3D%22300%22%20fill%3D%22%231a73e8%22%20opacity%3D%220.12%22/%3E%3Ccircle%20cx%3D%22200%22%20cy%3D%22150%22%20r%3D%2280%22%20fill%3D%22%231a73e8%22%20opacity%3D%220.18%22/%3E%3Ctext%20x%3D%22200%22%20y%3D%22172%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2264%22%20font-weight%3D%22bold%22%20fill%3D%22%231a73e8%22%20text-anchor%3D%22middle%22%3EPS%3C/text%3E%3C/svg%3E",
+    "rating": {
+      "rate": 4.7,
+      "count": 68
+    }
+  },
+  {
+    "id": 5,
+    "title": "27 inch Monitor",
+    "price": 219.0,
+    "description": "Quad HD IPS display with a height adjustable stand and two HDMI inputs.",
+    "category": "electronics",
+    "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20400%20300%22%3E%3Crect%20width%3D%22400%22%20height%3D%22300%22%20fill%3D%22%231a73e8%22%20opacity%3D%220.12%22/%3E%3Ccircle%20cx%3D%22200%22%20cy%3D%22150%22%20r%3D%2280%22%20fill%3D%22%231a73e8%22%20opacity%3D%220.18%22/%3E%3Ctext%20x%3D%22200%22%20y%3D%22172%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2264%22%20font-weight%3D%22bold%22%20fill%3D%22%231a73e8%22%20text-anchor%3D%22middle%22%3E2I%3C/text%3E%3C/svg%3E",
+    "rating": {
+      "rate": 3.5,
+      "count": 75
+    }
+  },
+  {
+    "id": 6,
+    "title": "Desk Lamp",
+    "price": 29.0,
+    "description": "LED lamp with three colour temperatures and a USB port in the base.",
+    "category": "electronics",
+    "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20400%20300%22%3E%3Crect%20width%3D%22400%22%20height%3D%22300%22%20fill%3D%22%231a73e8%22%20opacity%3D%220.12%22/%3E%3Ccircle%20cx%3D%22200%22%20cy%3D%22150%22%20r%3D%2280%22%20fill%3D%22%231a73e8%22%20opacity%3D%220.18%22/%3E%3Ctext%20x%3D%22200%22%20y%3D%22172%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2264%22%20font-weight%3D%22bold%22%20fill%3D%22%231a73e8%22%20text-anchor%3D%22middle%22%3EDL%3C/text%3E%3C/svg%3E",
+    "rating": {
+      "rate": 3.8,
+      "count": 82
+    }
+  },
+  {
+    "id": 7,
+    "title": "Gold Hoop Earrings",
+    "price": 89.0,
+    "description": "Pair of 14 carat gold plated hoops, 25 mm diameter, with a hinged clasp.",
+    "category": "jewelery",
+    "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20400%20300%22%3E%3Crect%20width%3D%22400%22%20height%3D%22300%22%20fill%3D%22%23b45309%22%20opacity%3D%220.12%22/%3E%3Ccircle%20cx%3D%22200%22%20cy%3D%22150%22%20r%3D%2280%22%20fill%3D%22%23b45309%22%20opacity%3D%220.18%22/%3E%3Ctext%20x%3D%22200%22%20y%3D%22172%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2264%22%20font-weight%3D%22bold%22%20fill%3D%22%23b45309%22%20text-anchor%3D%22middle%22%3EGH%3C/text%3E%3C/svg%3E",
+    "rating": {
+      "rate": 4.1,
+      "count": 89
+    }
+  },
+  {
+    "id": 8,
+    "title": "Silver Chain Necklace",
+    "price": 65.0,
+    "description": "Sterling silver curb chain, 45 cm, with a lobster clasp.",
+    "category": "jewelery",
+    "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20400%20300%22%3E%3Crect%20width%3D%22400%22%20height%3D%22300%22%20fill%3D%22%23b45309%22%20opacity%3D%220.12%22/%3E%3Ccircle%20cx%3D%22200%22%20cy%3D%22150%22%20r%3D%2280%22%20fill%3D%22%23b45309%22%20opacity%3D%220.18%22/%3E%3Ctext%20x%3D%22200%22%20y%3D%22172%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2264%22%20font-weight%3D%22bold%22%20fill%3D%22%23b45309%22%20text-anchor%3D%22middle%22%3ESC%3C/text%3E%3C/svg%3E",
+    "rating": {
+      "rate": 4.4,
+      "count": 96
+    }
+  },
+  {
+    "id": 9,
+    "title": "Pearl Bracelet",
+    "price": 42.5,
+    "description": "Freshwater pearl bracelet on an adjustable cord.",
+    "category": "jewelery",
+    "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20400%20300%22%3E%3Crect%20width%3D%22400%22%20height%3D%22300%22%20fill%3D%22%23b45309%22%20opacity%3D%220.12%22/%3E%3Ccircle%20cx%3D%22200%22%20cy%3D%22150%22%20r%3D%2280%22%20fill%3D%22%23b45309%22%20opacity%3D%220.18%22/%3E%3Ctext%20x%3D%22200%22%20y%3D%22172%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2264%22%20font-weight%3D%22bold%22%20fill%3D%22%23b45309%22%20text-anchor%3D%22middle%22%3EPB%3C/text%3E%3C/svg%3E",
+    "rating": {
+      "rate": 4.7,
+      "count": 103
+    }
+  },
+  {
+    "id": 10,
+    "title": "Signet Ring",
+    "price": 120.0,
+    "description": "Solid silver signet ring with a flat oval face, available in three sizes.",
+    "category": "jewelery",
+    "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20400%20300%22%3E%3Crect%20width%3D%22400%22%20height%3D%22300%22%20fill%3D%22%23b45309%22%20opacity%3D%220.12%22/%3E%3Ccircle%20cx%3D%22200%22%20cy%3D%22150%22%20r%3D%2280%22%20fill%3D%22%23b45309%22%20opacity%3D%220.18%22/%3E%3Ctext%20x%3D%22200%22%20y%3D%22172%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2264%22%20font-weight%3D%22bold%22%20fill%3D%22%23b45309%22%20text-anchor%3D%22middle%22%3ESR%3C/text%3E%3C/svg%3E",
+    "rating": {
+      "rate": 3.5,
+      "count": 110
+    }
+  },
+  {
+    "id": 11,
+    "title": "Stone Drop Earrings",
+    "price": 55.0,
+    "description": "Drop earrings with a faceted stone and a silver hook.",
+    "category": "jewelery",
+    "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20400%20300%22%3E%3Crect%20width%3D%22400%22%20height%3D%22300%22%20fill%3D%22%23b45309%22%20opacity%3D%220.12%22/%3E%3Ccircle%20cx%3D%22200%22%20cy%3D%22150%22%20r%3D%2280%22%20fill%3D%22%23b45309%22%20opacity%3D%220.18%22/%3E%3Ctext%20x%3D%22200%22%20y%3D%22172%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2264%22%20font-weight%3D%22bold%22%20fill%3D%22%23b45309%22%20text-anchor%3D%22middle%22%3ESD%3C/text%3E%3C/svg%3E",
+    "rating": {
+      "rate": 3.8,
+      "count": 117
+    }
+  },
+  {
+    "id": 12,
+    "title": "Cotton Oxford Shirt",
+    "price": 39.0,
+    "description": "Long sleeve oxford shirt in 100% cotton with a button down collar.",
+    "category": "men's clothing",
+    "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20400%20300%22%3E%3Crect%20width%3D%22400%22%20height%3D%22300%22%20fill%3D%22%230f766e%22%20opacity%3D%220.12%22/%3E%3Ccircle%20cx%3D%22200%22%20cy%3D%22150%22%20r%3D%2280%22%20fill%3D%22%230f766e%22%20opacity%3D%220.18%22/%3E%3Ctext%20x%3D%22200%22%20y%3D%22172%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2264%22%20font-weight%3D%22bold%22%20fill%3D%22%230f766e%22%20text-anchor%3D%22middle%22%3ECO%3C/text%3E%3C/svg%3E",
+    "rating": {
+      "rate": 4.1,
+      "count": 124
+    }
+  },
+  {
+    "id": 13,
+    "title": "Slim Fit Jeans",
+    "price": 59.0,
+    "description": "Stretch denim jeans with a slim leg and a mid rise waist.",
+    "category": "men's clothing",
+    "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20400%20300%22%3E%3Crect%20width%3D%22400%22%20height%3D%22300%22%20fill%3D%22%230f766e%22%20opacity%3D%220.12%22/%3E%3Ccircle%20cx%3D%22200%22%20cy%3D%22150%22%20r%3D%2280%22%20fill%3D%22%230f766e%22%20opacity%3D%220.18%22/%3E%3Ctext%20x%3D%22200%22%20y%3D%22172%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2264%22%20font-weight%3D%22bold%22%20fill%3D%22%230f766e%22%20text-anchor%3D%22middle%22%3ESF%3C/text%3E%3C/svg%3E",
+    "rating": {
+      "rate": 4.4,
+      "count": 131
+    }
+  },
+  {
+    "id": 14,
+    "title": "Wool Overcoat",
+    "price": 149.0,
+    "description": "Single breasted coat in a wool blend, fully lined, with two side pockets.",
+    "category": "men's clothing",
+    "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20400%20300%22%3E%3Crect%20width%3D%22400%22%20height%3D%22300%22%20fill%3D%22%230f766e%22%20opacity%3D%220.12%22/%3E%3Ccircle%20cx%3D%22200%22%20cy%3D%22150%22%20r%3D%2280%22%20fill%3D%22%230f766e%22%20opacity%3D%220.18%22/%3E%3Ctext%20x%3D%22200%22%20y%3D%22172%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2264%22%20font-weight%3D%22bold%22%20fill%3D%22%230f766e%22%20text-anchor%3D%22middle%22%3EWO%3C/text%3E%3C/svg%3E",
+    "rating": {
+      "rate": 4.7,
+      "count": 138
+    }
+  },
+  {
+    "id": 15,
+    "title": "Canvas Sneakers",
+    "price": 49.0,
+    "description": "Low top canvas trainers with a rubber sole and a cushioned insole.",
+    "category": "men's clothing",
+    "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20400%20300%22%3E%3Crect%20width%3D%22400%22%20height%3D%22300%22%20fill%3D%22%230f766e%22%20opacity%3D%220.12%22/%3E%3Ccircle%20cx%3D%22200%22%20cy%3D%22150%22%20r%3D%2280%22%20fill%3D%22%230f766e%22%20opacity%3D%220.18%22/%3E%3Ctext%20x%3D%22200%22%20y%3D%22172%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2264%22%20font-weight%3D%22bold%22%20fill%3D%22%230f766e%22%20text-anchor%3D%22middle%22%3ECS%3C/text%3E%3C/svg%3E",
+    "rating": {
+      "rate": 3.5,
+      "count": 145
+    }
+  },
+  {
+    "id": 16,
+    "title": "Leather Belt",
+    "price": 35.0,
+    "description": "Full grain leather belt with a brushed metal buckle.",
+    "category": "men's clothing",
+    "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20400%20300%22%3E%3Crect%20width%3D%22400%22%20height%3D%22300%22%20fill%3D%22%230f766e%22%20opacity%3D%220.12%22/%3E%3Ccircle%20cx%3D%22200%22%20cy%3D%22150%22%20r%3D%2280%22%20fill%3D%22%230f766e%22%20opacity%3D%220.18%22/%3E%3Ctext%20x%3D%22200%22%20y%3D%22172%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2264%22%20font-weight%3D%22bold%22%20fill%3D%22%230f766e%22%20text-anchor%3D%22middle%22%3ELB%3C/text%3E%3C/svg%3E",
+    "rating": {
+      "rate": 3.8,
+      "count": 152
+    }
+  },
+  {
+    "id": 17,
+    "title": "Linen Summer Dress",
+    "price": 69.0,
+    "description": "Midi dress in washed linen with adjustable straps and side pockets.",
+    "category": "women's clothing",
+    "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20400%20300%22%3E%3Crect%20width%3D%22400%22%20height%3D%22300%22%20fill%3D%22%239d174d%22%20opacity%3D%220.12%22/%3E%3Ccircle%20cx%3D%22200%22%20cy%3D%22150%22%20r%3D%2280%22%20fill%3D%22%239d174d%22%20opacity%3D%220.18%22/%3E%3Ctext%20x%3D%22200%22%20y%3D%22172%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2264%22%20font-weight%3D%22bold%22%20fill%3D%22%239d174d%22%20text-anchor%3D%22middle%22%3ELS%3C/text%3E%3C/svg%3E",
+    "rating": {
+      "rate": 4.1,
+      "count": 159
+    }
+  },
+  {
+    "id": 18,
+    "title": "Cropped Denim Jacket",
+    "price": 89.0,
+    "description": "Cropped jacket in rigid denim with a button front and chest pockets.",
+    "category": "women's clothing",
+    "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20400%20300%22%3E%3Crect%20width%3D%22400%22%20height%3D%22300%22%20fill%3D%22%239d174d%22%20opacity%3D%220.12%22/%3E%3Ccircle%20cx%3D%22200%22%20cy%3D%22150%22%20r%3D%2280%22%20fill%3D%22%239d174d%22%20opacity%3D%220.18%22/%3E%3Ctext%20x%3D%22200%22%20y%3D%22172%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2264%22%20font-weight%3D%22bold%22%20fill%3D%22%239d174d%22%20text-anchor%3D%22middle%22%3ECD%3C/text%3E%3C/svg%3E",
+    "rating": {
+      "rate": 4.4,
+      "count": 166
+    }
+  },
+  {
+    "id": 19,
+    "title": "Knit Cardigan",
+    "price": 55.0,
+    "description": "Soft knit cardigan with a ribbed hem and shell buttons.",
+    "category": "women's clothing",
+    "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20400%20300%22%3E%3Crect%20width%3D%22400%22%20height%3D%22300%22%20fill%3D%22%239d174d%22%20opacity%3D%220.12%22/%3E%3Ccircle%20cx%3D%22200%22%20cy%3D%22150%22%20r%3D%2280%22%20fill%3D%22%239d174d%22%20opacity%3D%220.18%22/%3E%3Ctext%20x%3D%22200%22%20y%3D%22172%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2264%22%20font-weight%3D%22bold%22%20fill%3D%22%239d174d%22%20text-anchor%3D%22middle%22%3EKC%3C/text%3E%3C/svg%3E",
+    "rating": {
+      "rate": 4.7,
+      "count": 173
+    }
+  },
+  {
+    "id": 20,
+    "title": "Pleated Skirt",
+    "price": 45.0,
+    "description": "Knee length pleated skirt with an elasticated waistband.",
+    "category": "women's clothing",
+    "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20400%20300%22%3E%3Crect%20width%3D%22400%22%20height%3D%22300%22%20fill%3D%22%239d174d%22%20opacity%3D%220.12%22/%3E%3Ccircle%20cx%3D%22200%22%20cy%3D%22150%22%20r%3D%2280%22%20fill%3D%22%239d174d%22%20opacity%3D%220.18%22/%3E%3Ctext%20x%3D%22200%22%20y%3D%22172%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2264%22%20font-weight%3D%22bold%22%20fill%3D%22%239d174d%22%20text-anchor%3D%22middle%22%3EPS%3C/text%3E%3C/svg%3E",
+    "rating": {
+      "rate": 3.5,
+      "count": 180
+    }
+  }
+]

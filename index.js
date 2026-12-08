@@ -68,13 +68,28 @@ function validatePriceRange() {
     return true;
 }
 
-async function fetchProducts() {
+async function loadProducts() {
+    // The public demo API is behind bot protection, so it can refuse a normal
+    // browser. Fall back to the bundled sample data instead of showing an error.
     try {
         const response = await fetch('https://fakestoreapi.com/products');
         if (!response.ok) {
             throw new Error(`Failed to load products: ${response.status}`);
         }
-        allProducts = await response.json();
+        return await response.json();
+    } catch (apiError) {
+        console.warn('Falling back to bundled sample products:', apiError);
+        const local = await fetch('products.json');
+        if (!local.ok) {
+            throw new Error(`Failed to load sample products: ${local.status}`);
+        }
+        return await local.json();
+    }
+}
+
+async function fetchProducts() {
+    try {
+        allProducts = await loadProducts();
         renderCategories([...new Set(allProducts.map(product => product.category))]);
         renderProducts(allProducts);
     } catch (error) {
